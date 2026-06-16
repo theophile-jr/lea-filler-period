@@ -1,7 +1,8 @@
 # Léa Filler Period — Remplisseur de Bilans de Compétences
 
 Outil CLI pour remplir en 2 minutes les PDF *Bilan des compétences* (INSA / IFA /
-FormaSup) à chaque période — sans cliquer dans 48 cases à la souris.
+FormaSup) à chaque période, directement depuis le terminal — pratique sous Linux,
+sans dépendre d'Acrobat.
 
 À chaque période tu reçois **2 PDF** (le bilan de la période + le **cumulatif**).
 Tu les déposes dans `input/`, tu réponds une fois à chaque compétence, et les deux
