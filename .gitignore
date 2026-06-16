@@ -1,0 +1,13 @@
+# --- Données personnelles : NE JAMAIS publier ---
+# Tes bilans réels (entrée) et les PDF remplis (sortie)
+input/*.pdf
+output/*.pdf
+# Historique de tes notes
+notes.json
+
+# --- Divers ---
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
